@@ -38,7 +38,7 @@ const organizationSchema = {
       url: SITE_URL,
       description:
         "AI financial intelligence for CFOs and finance teams. Automated close, variance analysis, cash flow forecasting, and board prep for mid-market companies.",
-      telephone: "(917) 363-5487",
+      telephone: "516-814-9976",
       address: {
         "@type": "PostalAddress",
         streetAddress: "69 Roslyn Road",
