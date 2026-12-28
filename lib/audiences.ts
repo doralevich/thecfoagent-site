@@ -69,7 +69,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Get the Chair Back to Judgment",
-      body: "Build your agent online in about fifteen minutes, or book a consultation and we will scope it around your ERP and your board's reporting cadence.",
+      body: "Book a discovery call and we will scope it around your ERP and your board's reporting cadence.",
     },
   },
   {
@@ -124,7 +124,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Cut Days Off Every Close",
-      body: "Book a consultation and we will walk your actual close process, then scope the checklist, the flags, and the integrations around it.",
+      body: "Book a discovery call and we will walk your actual close process, then scope the checklist, the flags, and the integrations around it.",
     },
   },
   {
@@ -179,7 +179,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Meet the Reporting Bar Without the Hiring Round",
-      body: "Book a consultation and we will scope it against your sponsor's actual reporting package and covenant schedule.",
+      body: "Book a discovery call and we will scope it against your sponsor's actual reporting package and covenant schedule.",
     },
   },
   {
@@ -234,7 +234,7 @@ export const AUDIENCE_PAGES: Audience[] = [
     ],
     closing: {
       heading: "Get the Group Picture Every Month",
-      body: "Book a consultation and we will scope it around your entity structure, your systems, and how your consolidation actually works today.",
+      body: "Book a discovery call and we will scope it around your entity structure, your systems, and how your consolidation actually works today.",
     },
   },
 ];
