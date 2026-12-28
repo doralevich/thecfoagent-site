@@ -30,10 +30,10 @@ export const CAPABILITIES = [
 
 export const PROCESS = [
   {
-    phase: "15 min",
+    phase: "Setup",
     num: "01",
     title: "You Tell It Your Finance Stack",
-    body: "Your ERP, accounting platform and reporting tools, your close cadence, your chart of accounts, and what your board wants to see. That is the questionnaire, and your agent is built from it and running in about fifteen minutes.",
+    body: "Your ERP, accounting platform and reporting tools, your close cadence, your chart of accounts, and what your board wants to see. We build your agent from it and run it through real scenarios before go-live.",
   },
   {
     phase: "Week 1",
@@ -105,7 +105,7 @@ export const FAQS = [
   },
   {
     q: "How long does implementation take?",
-    a: "About fifteen minutes. The questionnaire is the configuration: your ERP and reporting tools, your close cadence, and what your board wants to see. Your agent is built from it and running as soon as you connect your systems. Hands-on onboarding and 30 days of training are available as an add-on, and come with every custom deployment.",
+    a: "It depends on the tools you connect and the work your agent takes on. We map out both with you first, including your ERP and reporting tools, your close cadence, and what your board wants to see. Then we build your agent and run it through real scenarios before go-live.",
   },
   {
     q: "Is our financial data secure?",
@@ -117,7 +117,7 @@ export const FAQS = [
   },
   {
     q: "What does it cost?",
-    a: "There are two ways to start. You can build your agent yourself online and see the price before you pay anything. For a custom deployment scoped to your ERP, integrations, and reporting complexity, book a consultation and we will give you a precise number within 48 hours.",
+    a: "It depends on your ERP, integrations, and reporting complexity. Book a discovery call and we will scope it with you.",
   },
   {
     q: "Does it replace anyone on my team?",
