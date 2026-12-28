@@ -116,10 +116,6 @@ export const FAQS = [
     a: "Yes. We have configured the CFO Agent for companies with multiple entities, subsidiaries, and properties. Consolidated reporting is one of the areas where the agent adds the most value.",
   },
   {
-    q: "What does it cost?",
-    a: "It depends on your ERP, integrations, and reporting complexity. Book a discovery call and we will scope it with you.",
-  },
-  {
     q: "Does it replace anyone on my team?",
     a: "It replaces the part of the job nobody wants: reconciliation chasing, checklist upkeep, first-draft commentary, and report assembly. Most finance leaders find it makes their controller and analysts more valuable, because they stop doing data collection and start doing analysis.",
   },
