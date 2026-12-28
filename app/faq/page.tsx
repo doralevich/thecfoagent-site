@@ -10,13 +10,11 @@ import { SITE_URL, breadcrumb, pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "Frequently Asked Questions",
   description:
-    "ERP compatibility, setup time, security, cost, multi-entity reporting, and how The CFO Agent differs from a fractional CFO.",
+    "ERP compatibility, security, multi-entity reporting, and how The CFO Agent differs from a fractional CFO.",
   path: "/faq",
   keywords: [
     "CFO AI FAQ",
-    "CFO AI cost",
     "CFO AI ERP compatibility",
-    "AI agent setup time",
   ],
 });
 

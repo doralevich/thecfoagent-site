@@ -70,7 +70,6 @@ export default function Home() {
               </h2>
               <p className="text-lg text-ink mt-4 max-w-3xl mx-auto">
                 Custom-connected to your systems. Trained on your reporting cadence.
-                Running from day one.
               </p>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
@@ -190,10 +189,10 @@ export default function Home() {
           </div>
         </section>
 
-        {/* INVESTMENT */}
+        {/* GETTING STARTED */}
         <section id="pricing" className="grid-dark-section py-20">
           <div className="max-w-6xl mx-auto px-6 text-center">
-            <Label on="dark">Investment</Label>
+            <Label on="dark">Getting Started</Label>
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-6 leading-tight">
               Built for Finance Leaders Who Need More Than a Tool
             </h2>
